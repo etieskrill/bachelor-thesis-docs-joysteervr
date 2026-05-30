@@ -1,0 +1,25 @@
+bozzio:
+  type: web
+  title: Bozzio
+  url: https://bozzio.ch/
+
+joysteer:
+  type: web
+  title: Bozzio joysteer
+  url: https://handicap.bozzio.ch/
+
+bozic:
+  type: thesis
+  title: JoysteerVR - A Driving Simulator for a New For of Driving
+  author: Marko Bozic
+  date: 2025-06-12
+
+joysteer-repo-github:
+  type: repository
+  title: Joysteer_Godot
+  url: https://github.com/Kragenator/Joysteer_Godot
+
+joysteer-repo:
+  type: repository
+  title: joysteerVR
+  url: https://gitlab.com/bozziodev/joysteer_vr
